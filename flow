@@ -1,0 +1,13 @@
+graph TD
+    A([MULA]) --> B[INPUT: Pilih Tajuk & Tulis Kod]
+    B --> C[PROSES: Jalankan Kod & Uji Sistem]
+    C --> D{Adakah Result Keluar?}
+    
+    D -- "TIDAK (Salah/Ralat)" --> B
+    D -- "YA (Berjaya)" --> E[OUTPUT: Website Berfungsi]
+    
+    E --> F([TAMAT])
+
+    style D fill:#fff2cc,stroke:#d6b656
+    style B fill:#dae8fc,stroke:#6c8ebf
+    style E fill:#d5e8d4,stroke:#82b366
